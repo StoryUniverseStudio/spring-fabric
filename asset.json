@@ -1,0 +1,126 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
+  "schema": 1,
+  "name": "spring-fabric",
+  "title": "Spring fabric",
+  "description": "An adjustable wire bed base for Blender: long wires, hooked links and coil springs.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/spring-fabric",
+  "tags": ["bed", "bedroom", "dorm", "furniture", "metal", "modern", "spring", "steel", "wire"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "dependencies": {"open": {"StoryUniverseStudio/coil-spring": "1.0.0", "StoryUniverseStudio/metal-bar": "1.0.2"}},
+  "interface": {
+    "offers": [
+      {
+        "name": "Spring fabric",
+        "kind": "node_group",
+        "file": "Spring fabric.blend",
+        "settings": [
+          {
+            "name": "Length",
+            "type": "number",
+            "unit": "m",
+            "default": 1.98,
+            "min": 0.1,
+            "max": 10.0,
+            "description": "Between the holes in the frame"
+          },
+          {
+            "name": "Width",
+            "type": "number",
+            "unit": "m",
+            "default": 0.87,
+            "min": 0.1,
+            "max": 10.0,
+            "description": "Between the holes in the frame"
+          },
+          {"name": "Long wires", "type": "integer", "default": 16, "min": 2, "max": 100, "description": "Running head to foot"},
+          {
+            "name": "Cross rows",
+            "type": "integer",
+            "default": 10,
+            "min": 1,
+            "max": 200,
+            "description": "Rows of hooked links that hold the long wires apart"
+          },
+          {"name": "Side springs", "type": "integer", "default": 2, "min": 1, "max": 100, "description": "Down each side"},
+          {
+            "name": "Side spacing",
+            "type": "number",
+            "unit": "m",
+            "default": 0.74,
+            "min": 0.0,
+            "max": 5.0,
+            "description": "Between the springs down each side"
+          },
+          {
+            "name": "Spring length",
+            "type": "number",
+            "unit": "m",
+            "default": 0.06,
+            "min": 0.03,
+            "max": 0.3,
+            "description": "Of each coil spring"
+          },
+          {
+            "name": "Spring width",
+            "type": "number",
+            "unit": "m",
+            "default": 0.016,
+            "min": 0.008,
+            "max": 0.1,
+            "description": "Across each coil"
+          },
+          {
+            "name": "Wire width",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0025,
+            "min": 0.001,
+            "max": 0.01,
+            "description": "Thickness of the wire"
+          },
+          {
+            "name": "Sag",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": -0.05,
+            "max": 0.2,
+            "description": "How far the middle hangs down"
+          },
+          {
+            "name": "Seed",
+            "type": "integer",
+            "default": 1,
+            "min": 0,
+            "max": 100000,
+            "description": "Slightly different wear for each number"
+          },
+          {
+            "name": "Edge wear",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.3,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Marks rubbed edges, for materials that show wear"
+          },
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          }
+        ],
+        "slots": ["Metal"],
+        "attributes": ["UVMap", "cavity", "wear"]
+      },
+      {"name": "Spring fabric", "kind": "object", "file": "Spring fabric.blend"}
+    ]
+  }
+}
