@@ -4,14 +4,14 @@
   "name": "spring-fabric",
   "title": "Spring fabric",
   "description": "An adjustable wire bed base for Blender: long wires, hooked links and coil springs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/spring-fabric",
   "tags": ["bed", "bedroom", "dorm", "furniture", "metal", "modern", "spring", "steel", "wire"],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
-  "dependencies": {"open": {"StoryUniverseStudio/coil-spring": "1.0.0", "StoryUniverseStudio/metal-bar": "1.0.2"}},
+  "dependencies": {"open": {"StoryUniverseStudio/coil-spring": "1.1.0", "StoryUniverseStudio/metal-bar": "1.1.0"}},
   "interface": {
     "offers": [
       {

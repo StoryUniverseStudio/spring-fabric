@@ -74,4 +74,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.1:** now lists Coil spring 1.1.0 and Metal bar 1.1.0. The Blender files are the same
 - **1.0.0:** first version. The shape was part of [Dorm bed](https://github.com/StoryUniverseStudio/dorm-bed) before
